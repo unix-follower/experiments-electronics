@@ -7,4 +7,4 @@
 - Wire 4x
 
 ## References
-- https://www.youtube.com/watch?v=OdHzRbR0xHQ&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=15
+- [Arduino Tutorial 15: Understanding Arduino For Loops](https://www.youtube.com/watch?v=OdHzRbR0xHQ&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=15)

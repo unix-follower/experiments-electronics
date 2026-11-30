@@ -6,4 +6,4 @@
 - Wire 5x
 
 ## References
-- https://www.youtube.com/watch?v=dHYKRrlPNzM&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=25
+- [Arduino Tutorial 24: Understanding Passive Buzzers](https://www.youtube.com/watch?v=dHYKRrlPNzM&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=25)

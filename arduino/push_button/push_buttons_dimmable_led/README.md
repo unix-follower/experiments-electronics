@@ -9,4 +9,4 @@
 - Wire 12x
 
 ## References
-- https://www.youtube.com/watch?v=XWL6Ydsmi0s&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=30
+- [Arduino Tutorial 29: Using Push Buttons to Create Dimmable LED](https://www.youtube.com/watch?v=XWL6Ydsmi0s&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=30)

@@ -7,4 +7,4 @@
 - Wire 6x
 
 ## References
-- https://www.youtube.com/watch?v=AgQW81zzR18&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=28
+- [Arduino Tutorial 27: Understanding Pushbuttons and Pull Up and Pull Down Resistors](https://www.youtube.com/watch?v=AgQW81zzR18&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=28)
