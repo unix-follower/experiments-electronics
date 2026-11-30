@@ -5,4 +5,4 @@
 - Wire 3x
 
 ## References
-- https://www.youtube.com/watch?v=aFHu65LiFok&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=31
+- [Arduino Tutorial 30: Understanding and Using Servos in Projects](https://www.youtube.com/watch?v=aFHu65LiFok&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=31)

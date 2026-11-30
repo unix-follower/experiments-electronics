@@ -7,4 +7,4 @@
 - Wire 7x
 
 ## References
-- https://www.youtube.com/watch?v=CITZIv3SmvU&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=18
+- [Arduino Tutorial 17: Understanding Arduino While Loops](https://www.youtube.com/watch?v=CITZIv3SmvU&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=18)

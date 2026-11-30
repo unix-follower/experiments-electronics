@@ -7,4 +7,4 @@
 - Wire 4x
 
 ## References
-- https://www.youtube.com/watch?v=42ahyWUkTiU&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=27
+- [Arduino Tutorial 26: More Fun with Photo Resistors](https://www.youtube.com/watch?v=42ahyWUkTiU&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=27)

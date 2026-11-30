@@ -8,4 +8,4 @@
 - Wire 6x
 
 ## References
-- https://www.youtube.com/watch?v=MAnAc_t0OrM&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=20
+- [Arduino Tutorial 19: Reading Strings from the Serial Monitor](https://www.youtube.com/watch?v=MAnAc_t0OrM&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=20)

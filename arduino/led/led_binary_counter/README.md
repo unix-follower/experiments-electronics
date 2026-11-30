@@ -6,4 +6,4 @@
 - Wire 9x
 
 ## References
-- https://www.youtube.com/watch?v=Lg39qKrdySU&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=7
+- [Arduino Tutorial 6: Build an LED Binary Counter](https://www.youtube.com/watch?v=Lg39qKrdySU&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=7)

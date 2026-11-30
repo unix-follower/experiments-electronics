@@ -6,4 +6,4 @@
 - Wire 5x
 
 ## References
-- https://www.youtube.com/watch?v=B6YEQj4d5WU&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=33
+- [Arduino Tutorial 32: Understanding and Using Joysticks in a Project](https://www.youtube.com/watch?v=B6YEQj4d5WU&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=33)

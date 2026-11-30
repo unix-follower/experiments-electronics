@@ -8,4 +8,4 @@
 - Wire 7x
 
 ## References
-- https://www.youtube.com/watch?v=WMkN-uHd-Xo&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=26
+- [Arduino Tutorial 25: Understanding Photoresistors and Photo Detectors](https://www.youtube.com/watch?v=WMkN-uHd-Xo&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=26)

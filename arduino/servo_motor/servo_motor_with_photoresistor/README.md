@@ -7,4 +7,4 @@
 - Wire 7x
 
 ## References
-- https://www.youtube.com/watch?v=4cdFHZ_Z-_Q&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=31
+- [Arduino Tutorial 31: Using Servo in a Simple Project](https://www.youtube.com/watch?v=4cdFHZ_Z-_Q&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=31)

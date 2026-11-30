@@ -6,4 +6,4 @@
 - Wire 5x
 
 ## References
-- https://www.youtube.com/watch?v=W5AApP9P-b0&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=24
+- [Arduino Tutorial 23: Changing Tone of an Active Buzzer](https://www.youtube.com/watch?v=W5AApP9P-b0&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=24)
