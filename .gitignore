@@ -20,6 +20,7 @@ fab/
 
 # Other
 .history
+data/out/
 
 # OS files
 .DS_Store

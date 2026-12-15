@@ -597,7 +597,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R=3Ω"
+		(property "Value" "R=1kΩ"
 			(at 146.05 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -666,7 +666,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b8ed583b-63b8-4d07-af90-19563e0ac0ef")
 		(property "Reference" "BT1"
 			(at 110.49 87.0584 0)
@@ -679,12 +678,13 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12v Battery_Cell"
-			(at 110.49 89.5984 0)
+		(property "Value" "AAA battery holder 12V"
+			(at 97.282 93.218 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "STIX Two Math")
 					(size 1.27 1.27)
 				)
 				(justify left)
